@@ -1,0 +1,17 @@
+{
+  "name": "gown-rental-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "db:setup": "node src/setup-db.js 001_init.sql",
+    "db:seed": "node src/setup-db.js 002_seed.sql"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^5.1.0",
+    "pg": "^8.13.0"
+  }
+}
